@@ -162,7 +162,7 @@ python3 scripts/benchmark_rag.py \
 # Đánh giá tự động bộ QA 30 câu bằng mã kiểm thử keyword
 python3 scripts/danh_gia_ket_qua_qa.py \
   --questions data/eval/generated_qa_30.json \
-  --results-dir results/generated_qa_30
+  --results results/generated_qa_30/qwen3_4b__bge_m3.json
 ```
 
 ### 5. Trò chuyện trực tiếp (Chatbot với Redis Memory)

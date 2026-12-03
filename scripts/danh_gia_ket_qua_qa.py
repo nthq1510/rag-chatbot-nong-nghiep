@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 
-s# Đọc file JSON UTF-8 từ đường dẫn truyền vào.
+# Đọc file JSON UTF-8 từ đường dẫn truyền vào.
 def load_json(path):
     """Đọc một file JSON UTF-8."""
     return json.loads(Path(path).read_text(encoding="utf-8"))
